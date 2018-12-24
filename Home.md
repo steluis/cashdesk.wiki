@@ -12,6 +12,11 @@ La figura seguente riporta lo schema generale di connessione e funzionamento.
 4. Uno o più PC in zona cassa facende funzione di postazione operatore. Anche il WebServer può funzionare da postazione operatore;
 5. Una stampante in zona cucina che per questioni di distanza dalle postazioni di cassa sarà quasi sempre obbligatoriamente connessa via rete;
 
+Il principio generale di funzionamento è il seguente. 
+In zona cassa si ricevono le comande dei clienti e tramite interfaccia web inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/>Telefono o qualsiasi apparato dotato di interfaccia web, connesso alla rete, che possa accedere alla pagina principale del WebServer.
+**Non è necessaria l'installazione di alcun software** nelle workstation in cassa, è sufficiente siano dotate di un qualsiasi browser: Internet Explorer, Firefox, Opera, Chrome ecc.
+
+
 # Installazione su scheda Raspberry PI
 L'installazione su scheda Raspberry PI è la modalità preferita e fortemente consigliato per l'utilizzazione più semplice e immediata del software.
 ## Occorrente
