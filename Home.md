@@ -13,9 +13,10 @@ La figura seguente riporta lo schema generale di connessione e funzionamento.
 5. Una stampante in zona cucina che per questioni di distanza dalle postazioni di cassa sarà quasi sempre obbligatoriamente connessa via rete;
 
 Il principio generale di funzionamento è il seguente. 
-In zona cassa si ricevono le comande dei clienti e tramite interfaccia web inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/>Telefono o qualsiasi apparato dotato di interfaccia web, connesso alla rete, che possa accedere alla pagina principale del WebServer.
+In zona cassa si ricevono le comande dei clienti e tramite interfaccia web inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/Smartphone o qualsiasi apparato con un browser web, connesso alla rete, che possa quindi accedere alla pagina principale del WebServer.
 **Non è necessaria l'installazione di alcun software** nelle workstation in cassa, è sufficiente siano dotate di un qualsiasi browser: Internet Explorer, Firefox, Opera, Chrome ecc.
-
+Una volta inseriti i dati della comanda verrà generato uno scontrino nella stampante di cassa e la copia dello stesso uscirà nella stampante in cucina.
+A questo punto il cliente può sedersi e mettersi comodo in attesa che la sua richiesta venga elaborata in cucina. Il suo numero sarà chiamato una volta che i piatti richiesti sono pronti.
 
 # Installazione su scheda Raspberry PI
 L'installazione su scheda Raspberry PI è la modalità preferita e fortemente consigliato per l'utilizzazione più semplice e immediata del software.
