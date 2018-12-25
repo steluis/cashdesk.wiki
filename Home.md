@@ -5,7 +5,6 @@ Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piatta
 
 # Principio di funzionamento
 La figura seguente riporta lo schema generale di connessione e funzionamento.
-`echo "Ciao<br>"`
 
 
 1. Scheda Raspberry PI o PC con funzione di WebServer e software CashDesk;
