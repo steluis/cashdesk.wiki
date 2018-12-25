@@ -5,7 +5,7 @@ Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piatta
 
 # Principio di funzionamento
 La figura seguente riporta lo schema generale di connessione e funzionamento.
-
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/presentazione1.jpg)
 
 1. Scheda Raspberry PI o PC con funzione di WebServer e software CashDesk;
 2. Switch/Hub per la connessione dei PC/Server/Stampanti;
