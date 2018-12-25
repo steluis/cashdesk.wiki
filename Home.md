@@ -24,7 +24,14 @@ L'installazione su scheda Raspberry PI è la modalità preferita e fortemente co
 ## Occorrente
 1. Scheda Raspberry PI, meglio se l'ultima versione rilasciata PI3 modello B. 
 2. Scheda micro SD da almeno 8GB
-3. Stampanti per la stampa delle ricevute/scontrini. Vedere il paragrafo [Stampanti](www.google.it) per la scelta e la configurazione delle stampanti.
+3. Stampanti per la stampa delle ricevute/scontrini. Vedere il paragrafo [Stampanti](https://github.com/steluis/cashdesk/wiki#stampanti) per la scelta e la configurazione delle stampanti.
+## Procedura di installazione
+1. Scaricare l'immagine iso del SO contenente il software già installato e configurato
+2. Copiare l'immagine nella scheda micro SD, una guida semplice e veloce in italiano si trova [qui](https://www.raspberrypi.org/app/uploads/2012/12/Raspberry_Pi_-_Guida_veloce.pdf) oppure il sito raspberry.org contiene innumerevoli [guide](https://www.raspberrypi.org/help/).
+3. Inserire la SD nel Raspberry e iniziare ad utilizzare l'applicazione
+
+
+
 
 # Stampanti
 
