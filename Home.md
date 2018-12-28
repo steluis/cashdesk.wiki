@@ -79,13 +79,29 @@ Potete trovare online una vastità di stampanti POS a prezzi veramente irrisori.
 **Qualsiasi stampante scegliate dovete ASSOLUTAMENTE verificare che supporti il protocollo ESC/POS.**
 E' un protocollo sviluppato da Epson specificatamente per stampanti POS al quale praticamente tutte le stampanti di questo genere si sono adeguate. Assicurtevi che quella che andrete ad acquistare lo supporti.
 Il range di costo va da poco più di 20€ (incluse spese di spedizione) per una stampante come quella di figura, con taglio manuale, larghezza della carta 58mm e collegamento USB.
+
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/issy.jpg)
 
 A circa 70€ per quella riportata qui sotto, dotata di presa USB, ethernet, taglierina automatica e larghezza carta 80mm.
+
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/pos80.jpg)
 
-Se avete un badge superiore, una stampante di marca da sicuramente garanzie maggiori anche in termini di affidabilità.
+Se avete un badge superiore, una stampante di marca darà sicuramente garanzie maggiori anche in termini di affidabilità.
+
+Qualora abbiate scelto di utilizzare una stampamte POS con protocollo ESC/POS sappiate che non dovrete preoccuparvi di scaricare e installare alcun driver. L'invio dei dati avviene in modalità RAW senza passare per lo spool (il buffer di stampa) del sistema operativo, CashDesk si occuperà di gestire la priorità della coda di stampa in caso di invii di richieste simultanee garantendo la massima velocità di stampa grazie all'utilizzo del protocollo ESC/POS.
+La sola cosa che vi dovete annotare sono due parametri, chiamati Product ID e Vendor ID, relativi alle stampanti collegate su porta USB. Ricavare questi due prametri è molto semplice, vi spiego subito come fare.
+
+* Per prima cosa accendete la stampante, collegate il cavo USB lato stampante **ma non collegatelo lato Raspberry**.
+* Aprite una shell di comandi e digitate il comando _sudo lsusb_. Vedrete comparire tutti i dispositivi USB collegati al Raspberry, come mouse, tastiera ecc.
 
 
- 
+* Ora accendete la stampante POS e ridate il comando _sudo lsusb_. Cosa notate ? E' apparsa una riga in più, quella della stampante che ora è collegata. Prendete nota dei due numerini dopo la scritta ID e separati dai due punti, il primo si chiama Product ID e il secondo Vendor ID.
+E' tutto, non serve altro.
+
+Se invece la stampante POS è collegata via rete, la cosa è ancora più semplice perché vi basta sapere l'indirizzo IP.
+
+E' tutto, possiamo ora passare al programma vero a proprio.
+
+
+* E' apparsa una riga in più rispetto a prima,
 
