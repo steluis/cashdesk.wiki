@@ -45,8 +45,9 @@ Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con un
 # Utilizzo del programma
 Se avete installato il software nel Raspberry copiando l'immagine scaricata da github, una volta accesa la vostra schedina preferita avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
 Gli utenti predefiniti sono:
-_root_ con password _cashdesk_
-_pi_ con password _cashdesk_
+* _root_ con password _cashdesk_
+* _pi_ con password _cashdesk_
+
 Il database MySQL (MariaDB) ha invece l'utente _cashdesksql_ con password _cashdesksql_
 Per accedere al programma aprite il browser sul Raspberry e digitate l'indirizzo http://localhost se invece vi collegate da un altro PC nella stessa rete digitate http://192.168.1.100 o l'indirizzo che avrete impostato.
 A questo punto si aprirà la pagina di login.
