@@ -1,8 +1,8 @@
 # Introduzione
-Cashdesk è nato come strumento di supporto per la gestione delle casse degli stand gastronomici alle sagre paesane.
+Cashdesk è nato come strumento di supporto per la gestione delle casse negli stand gastronomici. 
  
 Con semplici modifiche è adattabile laddove sia necessario rilasciare delle ricevute numerate e gestire delle code di clienti in attesa.
-Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piattaforma, inizialmente veniva installato in un PC con Linux Ubuntu e così può essere ancora utilizzato, tuttavia risulta più comodo ed immediato copiare l'immagine del sistema in una SD card per Raspberry ed avere così il tutto funzionante e già configurato in pochi secondi.
+Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piattaforma con web server, in linea di principio può essere installato in qualsiasi PC con sistema poerativo Linux, tuttavia risulta più comodo ed immediato copiare l'immagine del sistema in una SD card per Raspberry ed avere così il tutto funzionante e già configurato in pochi secondi.
 
 # Principio di funzionamento
 La figura seguente riporta lo schema generale di connessione e funzionamento.
@@ -33,9 +33,9 @@ L'installazione su scheda Raspberry PI è la modalità preferita e fortemente co
 
 # Installazione su hardware diverso da Raspberry
 Come detto in precedenza, l'installazione su Raspberry è la più immediata in quanto non richiede alcuna laboriosa configurazione del software.
-Se tuttavia qualcuno volesse cimentarsi nell'installazione in un hardware differente la cosa è possibile, fornisco per il momento i macropassi da seguire, una guida più completa sarà sviluppata in futuro:
+Se tuttavia qualcuno volesse cimentarsi nell'installazione su di un hardware differente la cosa è possibile, fornisco per il momento i macropassi da seguire, una guida più completa sarà sviluppata in futuro:
 1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione va bane.
-2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin.
+2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin. Installare Python 2.7 e la libreria [Python ESC/POS](https://github.com/python-escpos/python-escpos)
 3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file public_html.zip andremo così a creare la struttura /home/User/public_html/cashdesk
 4. Configurare Apache2 affinchè la directory di lavoro contenente le pagine web sia /home/User/public_html/cashdesk
 5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesk' con password 'cashdesk'
@@ -44,7 +44,7 @@ Se tuttavia qualcuno volesse cimentarsi nell'installazione in un hardware differ
 Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con uno degli utenti configurati, ad esempio 'utente1' con password 'utente1' e iniziate ad usare il programma.
 
 # Utilizzo del programma
-Se avete installato il software nel Raspberry copiando l'immagine scaricata da github, inserite la memoria flashata con la ISO nel Raspberry e accendete la schedina. Questa avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
+Se avete installato il software nel Raspberry flashando una memory card a partire dalla iso, inserite la memoria nel Raspberry e accendete la schedina. Questa avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
 Gli utenti predefiniti sono:
 * _root_ con password _cashdesk_
 * _pi_ con password _cashdesk_
@@ -62,23 +62,25 @@ Prima di continuare con la spiegazione del funzionamento del programma vanno con
 # Stampanti
 Immaginate una normale situazione in un qualsiasi stang gastronomico, dove decine o centinaia di ordinazioni devono essere gestite a pranzo o a cena. Per ogni ordinazione dovete stampare uno scontrino in cassa da consegnare al cliente e uno in cucina, è evidentemente poco conveniente sia in termini di tempo che economicamente affidarsi ad una stampante laser o peggio ancora a getto di inchiostro. I costi per i ricambi di toner e cartucce sarebbero davvero esorbitanti e i tempi di stampa non compatibili con quelli richiesti per smaltire velocemente le code di clienti in attesa.
 E' molto più conveniente l'utilizzo di stampanti a carta termica. Tuttavia il software è stato progettato per gestire entrambe le tipologia di stampanti:
-* Stampante tradizionale (toner/inkjet o altro) installata come stampante di sistema di sistema sul Raspberry. In questo caso la stampa avviene su fogli di formato A5 (un A4 tagliato a metà nel senso della larghezza);
+* Stampante tradizionale (toner/inkjet o altro) installata come stampante di sistema. In questo caso la stampa avviene su fogli di formato A5 (un A4 tagliato a metà nel senso della larghezza);
 * Stampante su carta termica di larghezza 56mm o 80mm, collegata via USB o via rete. **Non è necessario installare alcun driver**, le stampanti devono essere ESC/POS compatibili (praticamente tutte lo sono).
 
 ## Configurazione di una stampante tradizionale
 Come detto sopra l'utilizzo di stampanti inkjet o laser per la stampa degli scontrini non è conveniente, tuttavia il software Cashdesk non le esclude a priori e se volete potete comunque utilizzarle.
-Occorre innanzi tutto configurarle in Raspbian, il sistema operativo del Raspberry. Procuratevi i driver e seguite le istruzioni del produttore, dovete arrivare ad avere la stampante visibile a sistema e funzionante.
+Occorre innanzi tutto configurarle in Raspbian, il sistema operativo del Raspberry. Procuratevi i driver e seguite le istruzioni del produttore, dovete arrivare ad avere la stampante installata e funzionante, stampate una pagina di prova per sicurezza e impostate il formato della carta su A5.
 Non posso darvi indicazioni specifiche perché ogni stampante fa storia a se'. Vi suggerisco di utilizzare CUPS, l'utility web per cofigurare le stampanti. Per accadervi aprite il browser dal Raspberry e digitate http://localhost:631 quindi seguite le istruzioni.
 
 ## Scelta e configurazione di una stampante POS
 Le stampanti POS sono stampanti specificatamente dedicate alla stampa degli scontrini e ricevute. Non utilizzano cartucce di inchiostro ma stampano su rotoli di carta termica. Un rotolo di carta lungo 20m costa qualche decina di centesimi di euro e basta per circa 200 scontrini, la convenienza economica rispetto al toner è evidente.
 Potete trovare online una vastità di stampanti POS a prezzi veramente irrisori. Le caratteristiche principali da considerare sono:
 * Larghezza della carta, in genere 58mm oppure 80mm;
-* Connettività: USB e/o Ethernet. Qualche stampante supporta anche la connessione seriale ma il software non la supporta pertanto lasciate perdere questa caratteristica.
-* Taglierina automatica o manuale. Questa è una funzione utile, il taglio automatico è gestito dal software ed è una vera comodità. Da tenere presente specialmente per la stampante che deve andare in cucina, nel caos delle ore di punta quando gli scontrini escono come se piovesse, mettersi a dividerli uno per uno è una follia. Il taglio parziale ha il vantaggio di poterli mantenere collegati assieme senza vederli svolazzare in giro per la cucina e nel contempo si possono dividere in una frazione di secondo.
+* Connettività: USB e/o Ethernet, talvolta anche wireless. Qualche stampante supporta anche la connessione seriale ma il software non la supporta pertanto lasciate perdere questa caratteristica.
+* Taglierina automatica o manuale. Questa è una funzione utile, il taglio automatico è gestito da Cashdesk ed è una vera comodità. Da tenere presente specialmente per la stampante che deve andare in cucina, nel caos delle ore di punta quando gli scontrini escono come se piovesse, mettersi a dividerli uno per uno è una follia. Il taglio parziale ha il vantaggio di poterli mantenere collegati assieme senza vederli svolazzare in giro per la cucina e nel contempo si possono dividere in una frazione di secondo.
 **Qualsiasi stampante scegliate dovete ASSOLUTAMENTE verificare che supporti il protocollo ESC/POS.**
 E' un protocollo sviluppato da Epson specificatamente per stampanti POS al quale praticamente tutte le stampanti di questo genere si sono adeguate. Assicurtevi che quella che andrete ad acquistare lo supporti.
-In definitiva la vostra scelta 
+Il range di costo va da poco più di 20€ (incluse spese di spedizione) per una stampante come quella di figura, con taglio manuale, larghezza della carta 58mm e collegamento USB.
+A circa 70€ per quella riportata qui sotto, dotata di presa USB, ethernet, taglierina automatica e larghezza carta 80mm.
+Se avete un badge superiore, una stampante di marca da sicuramente garanzie maggiori anche in termini di affidabilità.
 
 
  
