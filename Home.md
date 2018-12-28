@@ -96,7 +96,7 @@ La sola cosa che vi dovete annotare sono due parametri, chiamati Product ID e Ve
 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/lsusb-1.png)
 
-* Ora accendete la stampante POS e ridate il comando _sudo lsusb_. Cosa notate ? E' apparsa una riga in più, quella della stampante che ora è collegata. Prendete nota dei due numerini dopo la scritta ID e separati dai due punti, il primo si chiama Product ID e il secondo Vendor ID.
+* Ora accendete la stampante POS e ridate il comando _sudo lsusb_. Cosa notate ? E' apparsa una riga in più, quella della stampante che ora è collegata. Prendete nota dei due numerini dopo la scritta ID e separati dai due punti, il primo si chiama Product ID e il secondo Vendor ID, nell'esempio sotto sono 0416 e 5011.
 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/lsusb-2.png)
 
