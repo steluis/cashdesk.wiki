@@ -60,7 +60,10 @@ Entrate con uno degli account.
 Prima di continuare con la spiegazione del funzionamento del programma vanno configurate le stampanti, senza le quali il programma non funziona ... o meglio funziona me non avrebbe alcun senso utilizzarlo.
 
 # Stampanti
-
+Immaginate una normale situazione in un qualsiasi stang gastronomico, dove decine o centinaia di ordinazioni devono essere gestite a pranzo o a cena. Per ogni ordinazione dovete stampare uno scontrino in cassa da consegnare al cliente e uno in cucina, è evidentemente poco conveniente sia in termini di tempo che economicamente affidarsi ad una stampante laser o peggio ancora a getto di inchiostro. I costi per i ricambi di toner e cartucce sarebbero davvero esorbitanti e i tempi di stampa non compatibili con quelli richiesti per smaltire velocemente le code di clienti in attesa.
+E' molto più conveniente l'utilizzo di stampanti a carta termica. Tuttavia il software è stato progettato per gestire entrambe le tipologia di stampanti:
+* Stampante tradizionale (toner/inkjet o altro) installata come stampante di sistema di sistema sul Raspberry. In questo caso la stampa avviene su fogli di formato A5 (un A4 tagliato a metà nel senso della larghezza);
+* Stampante su carta termica di larghezza 56mm o 80mm, collegata via USB o via rete. **Non è necessario installare alcun driver**. 
 
  
 
