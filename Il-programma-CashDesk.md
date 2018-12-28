@@ -16,3 +16,4 @@ Nella stessa finestra potete scegliere la stampante sulla quale l'utente che si 
 
 # Schermata principale
 
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/schermataprincipale.png)
