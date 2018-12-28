@@ -1,5 +1,6 @@
 # Introduzione
-Cashdesk è nato qualche anno fa come strumento di supporto per la gestione delle casse alle sagre paesane e simili eventi. 
+Cashdesk è nato come strumento di supporto per la gestione delle casse degli stand gastronomici alle sagre paesane.
+ 
 Con semplici modifiche è adattabile laddove sia necessario rilasciare delle ricevute numerate e gestire delle code di clienti in attesa.
 Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piattaforma, inizialmente veniva installato in un PC con Linux Ubuntu e così può essere ancora utilizzato, tuttavia risulta più comodo ed immediato copiare l'immagine del sistema in una SD card per Raspberry ed avere così il tutto funzionante e già configurato in pochi secondi.
 
@@ -9,12 +10,12 @@ La figura seguente riporta lo schema generale di connessione e funzionamento.
 
 1. Scheda Raspberry PI o PC con funzione di WebServer e software CashDesk;
 2. Switch/Hub per la connessione dei PC/Server/Stampanti;
-3. Una o più stampanti posizionate nella postazione di cassa, connesse al WebServer via USB o in rete;
+3. Una o più stampanti di cassa, connesse al WebServer via USB o in rete;
 4. Uno o più PC in zona cassa facenti funzione di postazione operatore. Anche il WebServer può funzionare da postazione operatore basta collegarci un monitor, tastiera e mouse.
 5. Una stampante in zona cucina che per questioni di distanza dalle postazioni di cassa sarà quasi sempre obbligatoriamente connessa via rete;
 
-Il principio generale di funzionamento è il seguente. 
-Gli operatori in cassa si ricevono le ordinazioni dei clienti che tramite interfaccia web vengono inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/Smartphone o qualsiasi dispositivo con un browser web, connesso alla rete, che possa quindi accedere alla pagina principale del WebServer.
+Il principio generale di funzionamento è piuttosto semplice. 
+Gli operatori in cassa ricevono le ordinazioni dei clienti e tramite interfaccia web vengono inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/Smartphone o qualsiasi dispositivo con un browser web, connesso alla rete, che possa quindi accedere alla pagina principale del WebServer.
 **Non è necessaria l'installazione di alcun software** dedicato nelle workstation in cassa. Come detto basta un comune browser: Internet Explorer, Firefox, Opera, Chrome ecc.
 Una volta inseriti i dati dell'ordine verrà generato uno scontrino nella stampante di cassa e la copia dello stesso uscirà nella stampante in cucina.
 A questo punto il cliente può sedersi e mettersi comodo in attesa che la sua richiesta venga elaborata in cucina. Il suo numero sarà chiamato una volta che i piatti richiesti sono pronti.
@@ -24,7 +25,7 @@ L'installazione su scheda Raspberry PI è la modalità preferita e fortemente co
 ## Occorrente
 1. Scheda Raspberry PI, meglio se l'ultima versione rilasciata (ad oggi PI3 modello B). 
 2. Scheda micro SD da almeno 8GB
-3. Stampanti per la stampa delle ricevute/scontrini. Vedere il paragrafo [Stampanti](https://github.com/steluis/cashdesk/wiki#stampanti) per la scelta e la configurazione delle stampanti.
+3. Stampanti per la stampa delle ricevute/scontrini. Vedere il paragrafo [Stampanti](https://github.com/steluis/cashdesk/wiki#stampanti) per la scelta e la configurazione.
 ## Procedura di installazione
 1. Scaricatevi l'immagine iso del SO contenente il software già installato e configurato
 2. Copiate l'immagine nella scheda micro SD, una guida semplice e veloce in italiano si trova [qui](https://www.raspberrypi.org/app/uploads/2012/12/Raspberry_Pi_-_Guida_veloce.pdf) oppure il sito raspberry.org contiene innumerevoli [guide](https://www.raspberrypi.org/help/).
@@ -36,14 +37,14 @@ Se tuttavia qualcuno volesse cimentarsi nell'installazione in un hardware differ
 1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione va bane.
 2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin.
 3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file public_html.zip andremo così a creare la struttura /home/User/public_html/cashdesk
-4. Configurare Apache2 affinchè la directory principale contenente le pagine web sia /home/User/public_html/cashdesk
+4. Configurare Apache2 affinchè la directory di lavoro contenente le pagine web sia /home/User/public_html/cashdesk
 5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesk' con password 'cashdesk'
 6. Tramite PHPMyadmin creare il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql
 7. Accedete localmente al programma aprendo un browser e digitando http://localhost.
 Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con uno degli utenti configurati, ad esempio 'utente1' con password 'utente1' e iniziate ad usare il programma.
 
 # Utilizzo del programma
-Se avete installato il software nel Raspberry copiando l'immagine scaricata da github, una volta accesa la vostra schedina preferita avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
+Se avete installato il software nel Raspberry copiando l'immagine scaricata da github, inserite la memoria flashata con la ISO nel Raspberry e accendete la schedina. Questa avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
 Gli utenti predefiniti sono:
 * _root_ con password _cashdesk_
 * _pi_ con password _cashdesk_
