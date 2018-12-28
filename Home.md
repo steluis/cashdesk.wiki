@@ -14,9 +14,9 @@ La figura seguente riporta lo schema generale di connessione e funzionamento.
 5. Una stampante in zona cucina che per questioni di distanza dalle postazioni di cassa sarà quasi sempre obbligatoriamente connessa via rete;
 
 Il principio generale di funzionamento è il seguente. 
-In zona cassa si ricevono le comande dei clienti e tramite interfaccia web vengono inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/Smartphone o qualsiasi apparato con un browser web, connesso alla rete, che possa quindi accedere alla pagina principale del WebServer.
-**Non è necessaria l'installazione di alcun software** nelle workstation in cassa, è sufficiente siano dotate di un qualsiasi browser: Internet Explorer, Firefox, Opera, Chrome ecc.
-Una volta inseriti i dati della comanda verrà generato uno scontrino nella stampante di cassa e la copia dello stesso uscirà nella stampante in cucina.
+Gli operatori in cassa si ricevono le ordinazioni dei clienti che tramite interfaccia web vengono inserite a sistema. Il numero di operatori in cassa è illimitato, è sufficiente un PC/Tablet/Smartphone o qualsiasi dispositivo con un browser web, connesso alla rete, che possa quindi accedere alla pagina principale del WebServer.
+**Non è necessaria l'installazione di alcun software** dedicato nelle workstation in cassa. Come detto basta un comune browser: Internet Explorer, Firefox, Opera, Chrome ecc.
+Una volta inseriti i dati dell'ordine verrà generato uno scontrino nella stampante di cassa e la copia dello stesso uscirà nella stampante in cucina.
 A questo punto il cliente può sedersi e mettersi comodo in attesa che la sua richiesta venga elaborata in cucina. Il suo numero sarà chiamato una volta che i piatti richiesti sono pronti.
 
 # Installazione su scheda Raspberry PI
@@ -30,6 +30,17 @@ L'installazione su scheda Raspberry PI è la modalità preferita e fortemente co
 2. Copiare l'immagine nella scheda micro SD, una guida semplice e veloce in italiano si trova [qui](https://www.raspberrypi.org/app/uploads/2012/12/Raspberry_Pi_-_Guida_veloce.pdf) oppure il sito raspberry.org contiene innumerevoli [guide](https://www.raspberrypi.org/help/).
 3. Inserire la SD nel Raspberry e iniziare ad utilizzare l'applicazione
 
+# Installazione su hardware diverso da Raspberry
+Come detto in precedenza, l'installazione su Raspberry è la più immediata in quanto non richiede alcuna configurazione de sistema.
+Se tuttavia qualcuno volesse cimentarsi nell'installazione in un hardware differente la cosa è possibile, fornisco per il momento i macropassi da seguire, una guida più completa sarà sviluppata in futuro:
+1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione in lina di massima va bane.
+2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin.
+3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file public_html.zip andremo così a creare la struttura /home/User/public_html/cashdesk
+4. Configurare Apache2 affinchè la directory principale da cui leggere sia /home/User/public_html/cashdesk
+5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesk' con password 'cashdesk'
+6. Tramite PHPMyadmin create il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql
+7. Accedete localmente al programma aprendo un browser e digitando http://localhost.
+Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con uno degli utenti configurati, ad esempio 'utente1' con password 'utente1' e iniziate ad usare il programma.
 
 
 
