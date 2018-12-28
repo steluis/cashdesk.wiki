@@ -1,7 +1,7 @@
 # Introduzione
-Cashdesk è nato qualche anno fa come strumento di supporto per la gestione delle casse alle sagre paesane o per eventi simili. 
+Cashdesk è nato qualche anno fa come strumento di supporto per la gestione delle casse alle sagre paesane e simili eventi. 
 Con semplici modifiche è adattabile laddove sia necessario rilasciare delle ricevute numerate e gestire delle code di clienti in attesa.
-Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piattaforma, inizialmente veniva installato in un PC con Linux Ubunto e così può essere ancora utilizzato, tuttavia risulta più comodo ed immediato copiare l'immagine del sistema in una SD card per Raspberry ed avere così un sistema funzionante in pochi secondi.
+Il software è scritto in PHP e Python pertanto è portabile in qualsiasi piattaforma, inizialmente veniva installato in un PC con Linux Ubuntu e così può essere ancora utilizzato, tuttavia risulta più comodo ed immediato copiare l'immagine del sistema in una SD card per Raspberry ed avere così il tutto funzionante e già configurato in pochi secondi.
 
 # Principio di funzionamento
 La figura seguente riporta lo schema generale di connessione e funzionamento.
@@ -10,7 +10,7 @@ La figura seguente riporta lo schema generale di connessione e funzionamento.
 1. Scheda Raspberry PI o PC con funzione di WebServer e software CashDesk;
 2. Switch/Hub per la connessione dei PC/Server/Stampanti;
 3. Una o più stampanti posizionate nella postazione di cassa, connesse al WebServer via USB o in rete;
-4. Uno o più PC in zona cassa facende funzione di postazione operatore. Anche il WebServer può funzionare da postazione operatore;
+4. Uno o più PC in zona cassa facenti funzione di postazione operatore. Anche il WebServer può funzionare da postazione operatore basta collegarci un monitor, tastiera e mouse.
 5. Una stampante in zona cucina che per questioni di distanza dalle postazioni di cassa sarà quasi sempre obbligatoriamente connessa via rete;
 
 Il principio generale di funzionamento è il seguente. 
@@ -22,23 +22,23 @@ A questo punto il cliente può sedersi e mettersi comodo in attesa che la sua ri
 # Installazione su scheda Raspberry PI
 L'installazione su scheda Raspberry PI è la modalità preferita e fortemente consigliato per l'utilizzazione più semplice e immediata del software.
 ## Occorrente
-1. Scheda Raspberry PI, meglio se l'ultima versione rilasciata PI3 modello B. 
+1. Scheda Raspberry PI, meglio se l'ultima versione rilasciata (ad oggi PI3 modello B). 
 2. Scheda micro SD da almeno 8GB
 3. Stampanti per la stampa delle ricevute/scontrini. Vedere il paragrafo [Stampanti](https://github.com/steluis/cashdesk/wiki#stampanti) per la scelta e la configurazione delle stampanti.
 ## Procedura di installazione
-1. Scaricare l'immagine iso del SO contenente il software già installato e configurato
-2. Copiare l'immagine nella scheda micro SD, una guida semplice e veloce in italiano si trova [qui](https://www.raspberrypi.org/app/uploads/2012/12/Raspberry_Pi_-_Guida_veloce.pdf) oppure il sito raspberry.org contiene innumerevoli [guide](https://www.raspberrypi.org/help/).
-3. Inserire la SD nel Raspberry e iniziare ad utilizzare l'applicazione
+1. Scaricatevi l'immagine iso del SO contenente il software già installato e configurato
+2. Copiate l'immagine nella scheda micro SD, una guida semplice e veloce in italiano si trova [qui](https://www.raspberrypi.org/app/uploads/2012/12/Raspberry_Pi_-_Guida_veloce.pdf) oppure il sito raspberry.org contiene innumerevoli [guide](https://www.raspberrypi.org/help/).
+3. Inserite la SD nel Raspberry e iniziare ad utilizzare l'applicazione. Il primo passo da fare è quello di configurare le [stampanti](https://github.com/steluis/cashdesk/wiki#stampanti)
 
 # Installazione su hardware diverso da Raspberry
-Come detto in precedenza, l'installazione su Raspberry è la più immediata in quanto non richiede alcuna configurazione de sistema.
+Come detto in precedenza, l'installazione su Raspberry è la più immediata in quanto non richiede alcuna laboriosa configurazione del software.
 Se tuttavia qualcuno volesse cimentarsi nell'installazione in un hardware differente la cosa è possibile, fornisco per il momento i macropassi da seguire, una guida più completa sarà sviluppata in futuro:
-1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione in lina di massima va bane.
+1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione va bane.
 2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin.
 3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file public_html.zip andremo così a creare la struttura /home/User/public_html/cashdesk
-4. Configurare Apache2 affinchè la directory principale da cui leggere sia /home/User/public_html/cashdesk
+4. Configurare Apache2 affinchè la directory principale contenente le pagine web sia /home/User/public_html/cashdesk
 5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesk' con password 'cashdesk'
-6. Tramite PHPMyadmin create il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql
+6. Tramite PHPMyadmin creare il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql
 7. Accedete localmente al programma aprendo un browser e digitando http://localhost.
 Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con uno degli utenti configurati, ad esempio 'utente1' con password 'utente1' e iniziate ad usare il programma.
 
