@@ -42,7 +42,20 @@ Se tuttavia qualcuno volesse cimentarsi nell'installazione in un hardware differ
 7. Accedete localmente al programma aprendo un browser e digitando http://localhost.
 Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con uno degli utenti configurati, ad esempio 'utente1' con password 'utente1' e iniziate ad usare il programma.
 
-
+# Utilizzo del programma
+Se avete installato il software nel Raspberry copiando l'immagine scaricata da github, una volta accesa la vostra schedina preferita avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
+Gli utenti predefiniti sono:
+_root_ con password _cashdesk_
+_pi_ con password _cashdesk_
+Il database MySQL (MariaDB) ha invece l'utente _cashdesksql_ con password _cashdesksql_
+Per accedere al programma aprite il browser sul Raspberry e digitate l'indirizzo http://localhost se invece vi collegate da un altro PC nella stessa rete digitate http://192.168.1.100 o l'indirizzo che avrete impostato.
+A questo punto si aprirà la pagina di login.
+Ci sono 3 account predefiniti:
+_utente1_ con password _utente1_
+_utente2_ con password _utente2_
+_utente3_ con password _utente3_
+Entrate con uno degli account.
+Prima di continuare con la spiegazione del funzionamento del programma vanno configurate le stampanti, senza le quali il programma non funziona ... o meglio funziona me non avrebbe alcun senso utilizzarlo.
 
 # Stampanti
 
