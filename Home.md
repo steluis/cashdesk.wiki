@@ -94,8 +94,12 @@ La sola cosa che vi dovete annotare sono due parametri, chiamati Product ID e Ve
 * Per prima cosa accendete la stampante, collegate il cavo USB lato stampante **ma non collegatelo lato Raspberry**.
 * Aprite una shell di comandi e digitate il comando _sudo lsusb_. Vedrete comparire tutti i dispositivi USB collegati al Raspberry, come mouse, tastiera ecc.
 
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/lsusb-1.png)
 
 * Ora accendete la stampante POS e ridate il comando _sudo lsusb_. Cosa notate ? E' apparsa una riga in più, quella della stampante che ora è collegata. Prendete nota dei due numerini dopo la scritta ID e separati dai due punti, il primo si chiama Product ID e il secondo Vendor ID.
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/lsusb-2.png)
+
 E' tutto, non serve altro.
 
 Se invece la stampante POS è collegata via rete, la cosa è ancora più semplice perché vi basta sapere l'indirizzo IP.
@@ -103,5 +107,4 @@ Se invece la stampante POS è collegata via rete, la cosa è ancora più semplic
 E' tutto, possiamo ora passare al programma vero a proprio.
 
 
-* E' apparsa una riga in più rispetto a prima,
 
