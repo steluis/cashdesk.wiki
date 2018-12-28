@@ -79,10 +79,11 @@ Potete trovare online una vastità di stampanti POS a prezzi veramente irrisori.
 **Qualsiasi stampante scegliate dovete ASSOLUTAMENTE verificare che supporti il protocollo ESC/POS.**
 E' un protocollo sviluppato da Epson specificatamente per stampanti POS al quale praticamente tutte le stampanti di questo genere si sono adeguate. Assicurtevi che quella che andrete ad acquistare lo supporti.
 Il range di costo va da poco più di 20€ (incluse spese di spedizione) per una stampante come quella di figura, con taglio manuale, larghezza della carta 58mm e collegamento USB.
-
-
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/issy.jpg)
 
 A circa 70€ per quella riportata qui sotto, dotata di presa USB, ethernet, taglierina automatica e larghezza carta 80mm.
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/pos80.jpg)
+
 Se avete un badge superiore, una stampante di marca da sicuramente garanzie maggiori anche in termini di affidabilità.
 
 
