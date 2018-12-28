@@ -75,7 +75,10 @@ Le stampanti POS sono stampanti specificatamente dedicate alla stampa degli scon
 Potete trovare online una vastità di stampanti POS a prezzi veramente irrisori. Le caratteristiche principali da considerare sono:
 * Larghezza della carta, in genere 58mm oppure 80mm;
 * Connettività: USB e/o Ethernet. Qualche stampante supporta anche la connessione seriale ma il software non la supporta pertanto lasciate perdere questa caratteristica.
-* Taglierina automatica o manuale. Questa è una funzione utile, il taglio automatico è gestito dal software ed è una vera comodità. Da tenere presente specialmente per la stampante che deve andare in cucina, nel caos delle ore di punta quando gli scontrini escono come se piovesse, mettersi a dividerli uno per uno è impensabile. Il taglio parziale ha il vantaggio di poterli mantenere collegati assieme senza vederli svolazzare in giro per la cucina e nel contempo si possono dividere in una frazione di secondo.
+* Taglierina automatica o manuale. Questa è una funzione utile, il taglio automatico è gestito dal software ed è una vera comodità. Da tenere presente specialmente per la stampante che deve andare in cucina, nel caos delle ore di punta quando gli scontrini escono come se piovesse, mettersi a dividerli uno per uno è una follia. Il taglio parziale ha il vantaggio di poterli mantenere collegati assieme senza vederli svolazzare in giro per la cucina e nel contempo si possono dividere in una frazione di secondo.
+**Qualsiasi stampante scegliate dovete ASSOLUTAMENTE verificare che supporti il protocollo ESC/POS.**
+E' un protocollo sviluppato da Epson specificatamente per stampanti POS al quale praticamente tutte le stampanti di questo genere si sono adeguate. Assicurtevi che quella che andrete ad acquistare lo supporti.
+In definitiva la vostra scelta 
 
 
  
