@@ -63,7 +63,20 @@ Prima di continuare con la spiegazione del funzionamento del programma vanno con
 Immaginate una normale situazione in un qualsiasi stang gastronomico, dove decine o centinaia di ordinazioni devono essere gestite a pranzo o a cena. Per ogni ordinazione dovete stampare uno scontrino in cassa da consegnare al cliente e uno in cucina, è evidentemente poco conveniente sia in termini di tempo che economicamente affidarsi ad una stampante laser o peggio ancora a getto di inchiostro. I costi per i ricambi di toner e cartucce sarebbero davvero esorbitanti e i tempi di stampa non compatibili con quelli richiesti per smaltire velocemente le code di clienti in attesa.
 E' molto più conveniente l'utilizzo di stampanti a carta termica. Tuttavia il software è stato progettato per gestire entrambe le tipologia di stampanti:
 * Stampante tradizionale (toner/inkjet o altro) installata come stampante di sistema di sistema sul Raspberry. In questo caso la stampa avviene su fogli di formato A5 (un A4 tagliato a metà nel senso della larghezza);
-* Stampante su carta termica di larghezza 56mm o 80mm, collegata via USB o via rete. **Non è necessario installare alcun driver**. 
+* Stampante su carta termica di larghezza 56mm o 80mm, collegata via USB o via rete. **Non è necessario installare alcun driver**, le stampanti devono essere ESC/POS compatibili (praticamente tutte lo sono).
+
+## Configurazione di una stampante tradizionale
+Come detto sopra l'utilizzo di stampanti inkjet o laser per la stampa degli scontrini non è conveniente, tuttavia il software Cashdesk non le esclude a priori e se volete potete comunque utilizzarle.
+Occorre innanzi tutto configurarle in Raspbian, il sistema operativo del Raspberry. Procuratevi i driver e seguite le istruzioni del produttore, dovete arrivare ad avere la stampante visibile a sistema e funzionante.
+Non posso darvi indicazioni specifiche perché ogni stampante fa storia a se'. Vi suggerisco di utilizzare CUPS, l'utility web per cofigurare le stampanti. Per accadervi aprite il browser dal Raspberry e digitate http://localhost:631 quindi seguite le istruzioni.
+
+## Scelta e configurazione di una stampante POS
+Le stampanti POS sono stampanti specificatamente dedicate alla stampa degli scontrini e ricevute. Non utilizzano cartucce di inchiostro ma stampano su rotoli di carta termica. Un rotolo di carta lungo 20m costa qualche decina di centesimi di euro e basta per circa 200 scontrini, la convenienza economica rispetto al toner è evidente.
+Potete trovare online una vastità di stampanti POS a prezzi veramente irrisori. Le caratteristiche principali da considerare sono:
+* Larghezza della carta, in genere 58mm oppure 80mm;
+* Connettività: USB e/o Ethernet. Qualche stampante supporta anche la connessione seriale ma il software non la supporta pertanto lasciate perdere questa caratteristica.
+* Taglierina automatica o manuale. Questa è una funzione utile, il taglio automatico è gestito dal software ed è una vera comodità. Da tenere presente specialmente per la stampante che deve andare in cucina, nel caos delle ore di punta quando gli scontrini escono come se piovesse, mettersi a dividerli uno per uno è impensabile. Il taglio parziale ha il vantaggio di poterli mantenere collegati assieme senza vederli svolazzare in giro per la cucina e nel contempo si possono dividere in una frazione di secondo.
+
 
  
 
