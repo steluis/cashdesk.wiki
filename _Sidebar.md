@@ -8,6 +8,6 @@
 ## [1.4 Installazione su hardware diverso da Raspberry](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#installazione-su-hardware-diverso-da-raspberry)
 ## [1.5 Utilizzo del programma](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#utilizzo-del-programma)
 ## [1.6 Stampanti](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#stampanti)
-### 1.6.1 Configurzione di una stampante tradizionale
+### [1.6.1 Configurazione di una stampante tradizionale](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#configurazione-di-una-stampante-tradizionale)
 ### 1.6.2 Scelta e configurazione di una stampante POS
 # 2. Il programma CashDesk
