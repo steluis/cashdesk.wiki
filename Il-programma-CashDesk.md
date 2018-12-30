@@ -46,7 +46,7 @@ Quando avete terminato di aggiungere le stampanti tornate a guardare il riquadro
 Le stampanti sono finalmente configurate, è il momento di fare qualche prova di stampa.  
 
 # Emissione degli scontrini  
-Prima di aggiornare l'elenco dei piatti, utilizzando quello di default è il caso di verificare se le stampanti funzionano correttamente.  
+Prima di aggiornare l'elenco dei piatti, è il caso di verificare se le stampanti funzionano correttamente.  
 Come prima cosa scollegatevi dalla sessione di lavoro premendo la voce Sconnetti dal menu in alto. Quindi rifate il login ma stavolta selezionate la stampante che utilizzarete come stampante di cassa per l'operatore che sta facendo il login in questo momento.  
 Scegliete la voce _Emetti scontrini_ nel gruppo FUNZIONI del menu di sinistra.  
 
