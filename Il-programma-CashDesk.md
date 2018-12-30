@@ -49,5 +49,5 @@ Le stampanti sono finalmente configurate, è il momento di fare qualche prova di
 Prima di aggiornare l'elenco dei piatti, utilizzando quello di default è il caso di verificare se le stampanti funzionano correttamente.  
 Scegliete la voce _Emetti scontrini_ nel gruppo FUNZIONI del menu.  
 
-
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/emettiscontrini.png)
 
