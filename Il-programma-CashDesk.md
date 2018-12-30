@@ -47,7 +47,10 @@ Le stampanti sono finalmente configurate, è il momento di fare qualche prova di
 
 # Emissione degli scontrini  
 Prima di aggiornare l'elenco dei piatti, utilizzando quello di default è il caso di verificare se le stampanti funzionano correttamente.  
-Scegliete la voce _Emetti scontrini_ nel gruppo FUNZIONI del menu.  
+Come prima cosa scollegatevi dalla sessione di lavoro premendo la voce Sconnetti dal menu in alto. Quindi rifate il login ma stavolta selezionate la stampante che utilizzarete come stampante di cassa per l'operatore che sta facendo il login in questo momento.  
+Scegliete la voce _Emetti scontrini_ nel gruppo FUNZIONI del menu di sinistra.  
 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/emettiscontrini.png)
 
+Selezionate per qualche piatto tra quelli elencati una quantità diversa da zero e premete il pulsante Stampa.  
+Se tutto ha funzionato correttamente dovreste vedere uscire due scontrini, prima quello nella stampante di cassa e successivamente quello nella stampante di cucina. Saranno identici e riportaranno lo stesso numero progressivo.  
