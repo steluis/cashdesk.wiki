@@ -55,5 +55,5 @@ Scegliete la voce _Emetti scontrini_ nel gruppo FUNZIONI del menu di sinistra.
 Selezionate per qualche piatto tra quelli elencati una quantità diversa da zero e premete il pulsante Stampa.  
 Se tutto ha funzionato correttamente dovreste vedere uscire due scontrini, prima quello nella stampante di cassa e successivamente quello nella stampante di cucina. Saranno identici e riportaranno lo stesso numero progressivo.  
 
-![](https://github.com/steluis/cashdesk/blob/master/Immagini/issyscontrino.png)
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/issyscontrino.jpg)
 
