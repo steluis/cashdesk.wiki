@@ -1,5 +1,5 @@
 # Introduzione
-A questo punto avete installato il software sulla vostra scheda, configurato le stampanti o quanto meno preso nota dei parametri quali indirizzo IP, Product ID e Vendor ID che vi serviranno successivamente.  
+A questo punto avete installato il software sulla vostra scheda Raspberry PI, configurato le stampanti o quanto meno preso nota dei parametri quali indirizzo IP, Product ID e Vendor ID che vi serviranno successivamente.  
 Il vostro Raspberry in questo momento è un web server, per accedere al programma CashDesk dovete aprire un browser e digitare l'indirizzo IP del Raspberry.  
 D'ora in poi chiameremo PC client o semplicemente client la postazione che tramite il browser (explorer, firefox, opera, chrome, ...) accede al programma sul Raspberry.  
 Chiameremo web server il Raspberry.  
