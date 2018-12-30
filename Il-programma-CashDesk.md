@@ -25,3 +25,29 @@ Nella schermata principale sono visibili:
 * Infine nella parte centrale della schermata il messaggio di benvenuto con il nome dell'utente e il profilo. Da notare che al momento tutti gli utenti hanno profilo admin, questa opzione è stata introdotta nell'ottica di rendere disponibili in futuro funzioni diverse ad utenti con profili differenti.
 
 Nota scontata ma doverosa: gli utenti del programma e il relativo profilo admin non hanno nulla a che vedere con gli utenti del sistema operativo.
+
+# Menu Stampanti
+Questa voce di menù, che sta sotto al gruppo SETUP, vi consente di definire le stampanti disponibili per gli operatori di cassa e quella che sarà invece la stampante in cucina.  
+Selezionate la voce di menù e vi comparirà una schermata molto simile alla seguente.
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/setupstampanti.png)
+
+Se avete installato l'immagine iso per Raspberry sono già presenti delle stampanti di default, che non sono quasi sicuramente quelle che avrete voi pertanto potete tranquillamente rimuoverle.  
+Nel riquadro STAMPANTI DISPONIBILI premete sulla croce sotto la colonna Rimuovi per rimuovere la stampante.  
+## Aggiunta di una stampante  
+Guardate il riquadro AGGIUNGI STAMPANTE, nel memu a tendina sotto la colonna "Tipo o stampante" selezionate ESC-POS se quella che volete aggiungere è una stampante ESC/POS, oppure una delle stampanti tradizionali già configurate a sistema che dovrebbero comparirvi nel menu a tendina.  
+Se selezionate una delle stampanti installate a sistema tutti gli altri campi si disabiliteranno, il formato della carta è di default A5 e vi resta solo da dare una nome a piacere alla stampante. Premete il pulsante Aggiungi ed avete finito.  
+Se invece volete aggiungere una stampante ESC-POS dovrete specificare il tipo di connessione USB o Rete ethernet, nel caso scegliate Rete dovete indicare l'indirizzo IP della stampante mentre se la stampante è collegata allaporta USB del Raspberry dovete indicate i parametri Product ID e Vendor ID che si ricavano come spiegato in precedenza.  
+Date infine un nome alla stampante e scegliete la dimensione della carta.  
+Come ultimo parametro il tipo di codifica, questo serve per il riconoscimento delle lettere accentate e del simbolo euro (€). Varia a seconda del modello di stampante, se non conoscete il tipo di codifica sceglietene uno e verificate se funziona.  
+Proseguite in maniera analoga per le altre stampanti da aggiungere.  
+## Scelta della stampante in cucina  
+Quando avete terminato di aggiungere le stampanti tornate a guardare il riquadro STAMPANTI DISPONIBILI, sotto la colonna Cucina selezionate quella che sarà posizionata in cucina e premete il tasto Imposta.  
+Le stampanti sono finalmente configurate, è il momento di fare qualche prova di stampa.  
+
+# Emissione degli scontrini  
+Prima di aggiornare l'elenco dei piatti, utilizzando quello di default è il caso di verificare se le stampanti funzionano correttamente.  
+Scegliete la voce _Emetti scontrini_ nel gruppo FUNZIONI del menu.  
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/schermataemettiscontrini.png)
+
