@@ -2,7 +2,7 @@
 # 1. Introduzione e informazioni base
 ## [1.1 Introduzione](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#introduzione)
 ## [1.2 Principi di funzionamento](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#principio-di-funzionamento)
-## 1.3 Installazione su scheda Raspberry PI
+## [1.3 Installazione su scheda Raspberry PI](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#installazione-su-scheda-raspberry-pi)
 ### 1.3.1 Occorrente
 ### 1.3.2 Procedura di installazione
 ## 1.4 Installazione su hardware diverso da Raspberry
