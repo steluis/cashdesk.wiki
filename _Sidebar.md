@@ -1,6 +1,6 @@
 # **Indice**
-# [1. Introduzione e informazioni di base](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#introduzione)
-## 1.1 Introduzione
+#1. Introduzione e informazioni di base
+## [1.1 Introduzione](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#introduzione)
 ## 1.2 Principio di funzionamento
 ## 1.3 Installazione su scheda Raspberry PI
 ### 1.3.1 Occorrente
