@@ -15,7 +15,7 @@
 ## [2.2 Finestra di login](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#finestra-di-login)
 ## [2.3 Schermata principale](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#schermata-principale)
 ## [2.4 Menu stampanti](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#menu-stampanti)
-## [2.4.1 Aggiunta di una stampante](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#aggiunta-di-una-stampante)
+### [2.4.1 Aggiunta di una stampante](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#aggiunta-di-una-stampante)
 ### [2.4.2 Scelta della stampante in cucina](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#scelta-della-stampante-in-cucina)
 ## [2.5 Emissione degli scontrini](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#emissione-degli-scontrini)
 ## [2.6 Impostazioni](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#impostazioni)
