@@ -88,5 +88,19 @@ Scrivete nel campo **Intestazione** qualsiasi testo che volete fare apparire sot
 
 Passiamo ora alla definizione del logo. Nel menu a tendina compaiono i nomi dei logo che sono già nella directory _/home/pi/public_html/cashdesk/logos_, se è la prima volta che utilizzate il programma vedrete solo gli esempi pre caricati. Premete il pulsante Sfoglia... e selezionate dal vostro supporto il file immagine da utilizzare come logo quindi premete il pulsante Carica. Tornate al menu a tendina e a questo punto il file comparirà nella lista, selezionatelo e premete il tasto CONFERMA. Dovreste ora vederlo in piccolo a fianco del pulsante Carica.  
 
- 
+
+# Menu Carica/Salva archivio
+Questa funzionalità, che sta nel gruppo SETUP, consente di salvare il listino dei piatti con i relativi prezzi e gli altri parametri impostati. Utile per salvare i dati di un evento e riprenderli la volta successiva che lo stesso evento si ripropone, senza dover ogni volta riscrivere tutto il listino. Date un nome  epremete il pulsante Salva.  
+Una volta salvato l'archivio è disponibile tra quelli selezionabili nel menu a tendina per essere ricaricato all'occorrenza.  
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/CaricaSalvaArchivi.png)
+
+
+# Funzione Allunna Scontrino  
+Selezionando la voce Annulla scontrino nel gruppo FUNZIONI del menu proncipale si accede ad una schermata nella quale, inserendo il numero di uno scontrino già emesso, è possibile inviare un messaggio in cucina per annullare la richiesta.
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/AnnullaScontrino.png)
+  
+Lo scontrino sarà anche marcato come "annullato" nel database e quindi non conteggiato tra le statistiche dei piatti venduti.
+
 
