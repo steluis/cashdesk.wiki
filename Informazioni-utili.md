@@ -1,4 +1,4 @@
-# Informazioni sugli account di default  
+# Account di default  
 Se installate CashDesk copiando l'immagine iso in una scheda di memoria micro SD per utilizzarla in un Raspberry, vi troverete con una serie di impostazioni di default che riepilogo per comodità qui sotto.  
 
 **Utenti SO Linux**
@@ -8,7 +8,7 @@ Utente: pi - Password: cashdesk
 **Utenti database MySQL (MariaDB)**
 Utente: cashdesksql - Password: cashdesksql
 
-**Directory e file per il funzionamento del programma**  
+# Directory e file per il funzionamento del programma  
 /home/pi/Accounts_MySql/datilogin.txt - Questo file contiene gli account per la connessione al database.  
 /home/pi/public_html/cashdesk/ - Questa directory contiene i file PHP e Python del webserver. E' impostata come directory principale del web server Apache.  
 /home/pi/public_html/cashdesk/backup/ - Questa directory contiene i file sql di backup del database.  
