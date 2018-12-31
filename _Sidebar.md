@@ -19,4 +19,7 @@
 ### [2.4.2 Scelta della stampante in cucina](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#scelta-della-stampante-in-cucina)
 ## [2.5 Emissione degli scontrini](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#emissione-degli-scontrini)
 ## [2.6 Impostazioni](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#impostazioni)
-## 
+## [2.7 Menu Carica/Salva archivio](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#menu-caricasalva-archivio)
+## [2.8 Funzione Annulla Scontrino](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#funzione-annulla-scontrino)
+## [2.9 Funzione Ristampa Scontrino](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#funzione-ristampa-scontrino)
+## [2.10 Report Finale](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#report-finale)
