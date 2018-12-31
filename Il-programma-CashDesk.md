@@ -104,3 +104,30 @@ Selezionando la voce Annulla scontrino nel gruppo FUNZIONI del menu proncipale s
 Lo scontrino sarà anche marcato come "annullato" nel database e quindi non conteggiato tra le statistiche dei piatti venduti.
 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/Annulla18.jpg)
+
+# Funzione Ristampa Scontrino  
+Può tornare utile dover ristampare uno scontrino, ad esempio se la carta è finita o si è verificato qualche problema che ha impedito la normale procedura di stampa.  
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/RistampaScontrino.png)
+
+Selezionare dal menu a tendina lo scontrino che si desidera ristampare e mettere la spunta sulla stamante attraverso la quale dovrà uscire.  
+ATTENZIONE: gli scontrini per stampanti POS vengono salvati con il formato _nn_gg-mm-aaaa_ dove  
+nn è il numero dello scontrino;  
+gg il giorno  
+mm il mese  
+aaaa l'anno  
+Ad esempio _10_24.12.2018_ è lo scontrino n.12 emesso il 24/12/2018.  
+Invece gli scontrini generati per le stampanti di sistema (inkjet, laser, ...) sono dei normali pdf e vengono salvati con il nome formattato come: scontrinoNN_A5.pdf  
+dove NN è il numero dello scontrino.  
+Premere il pusante STAMPA è lo scontrino selezionato verrà ristampato nella stampante o nelle stampanti scelte.
+
+# Report finale
+Selezionando _Report Finale_ dal menu principale nel gruppo FUNZIONI si otterrà la seguente schermata.  
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/ReportFinale.png)
+
+Impostare le date iniziale e finale quindi premere il pulsante Produzione Rapporto.  
+Verrà generato un file PDF contenente informazioni sul numero di coperti, piatti prodotti, ricavo ecc.  
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/EsempioReport.png)
+
