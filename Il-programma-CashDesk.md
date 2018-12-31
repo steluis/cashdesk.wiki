@@ -96,11 +96,11 @@ Una volta salvato l'archivio è disponibile tra quelli selezionabili nel menu a 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/CaricaSalvaArchivi.png)
 
 
-# Funzione Allunna Scontrino  
+# Funzione Annulla Scontrino  
 Selezionando la voce Annulla scontrino nel gruppo FUNZIONI del menu proncipale si accede ad una schermata nella quale, inserendo il numero di uno scontrino già emesso, è possibile inviare un messaggio in cucina per annullare la richiesta.
 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/AnnullaScontrino.png)
   
 Lo scontrino sarà anche marcato come "annullato" nel database e quindi non conteggiato tra le statistiche dei piatti venduti.
 
-
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/Annulla18.jpg)
