@@ -23,3 +23,6 @@
 ## [2.8 Funzione Annulla Scontrino](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#funzione-annulla-scontrino)
 ## [2.9 Funzione Ristampa Scontrino](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#funzione-ristampa-scontrino)
 ## [2.10 Report Finale](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#report-finale)
+# 3. Informazioni utili  
+## [3.1 Account di default](https://github.com/steluis/cashdesk/wiki/Informazioni-utili#account-di-default)
+## [3.2 Directory e file](https://github.com/steluis/cashdesk/wiki/Informazioni-utili#directory-e-file)
