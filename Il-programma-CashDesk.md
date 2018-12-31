@@ -57,3 +57,25 @@ Se tutto ha funzionato correttamente dovreste vedere uscire due scontrini, prima
 
 ![](https://github.com/steluis/cashdesk/blob/master/Immagini/issyssmall.jpg)
 
+Potete anche inserire delle note a fianco di ogni piatto mentre spuntando la voce _Per asporto_ comparirà la scritta ASPORTO sullo scontrino.  
+Riempendo il campo _Importo ricevuto_ nella finestra di conferma emissione scontrino sarà anche visualizzato il resto da dare al cliente.  
+
+Se la stampa è andata a buon fine significa che le stampanti sono state installate correttamente e siete già a buon punto. Potete passare al paragrafo successivo per l'aggiornamento dell'elenco dei piatti e altri setup.
+
+# Impostazioni  
+Selezionando la voce _Impostazioni_ del gruppo SETUP nel menu principale, avrete accesso alla pagina seguente.
+
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/schermataimpostazioni1.jpg)
+
+La parte in alto di questa sezione consente di inserire o rimuovere i piatti disponibili. Per rimuovere un piatto premere il pulsante con la croce, mentre per inserirlo posizionarsi sulla riga al di sotto della quale inserire il nuovo piatto e premere il pulsante con la freccia Blu.  
+Il significato dei campi **Descrizione** e **Importo** è ovvio, mentre il campo **Posizione** può assumere i valori _Alto_ o _Basso_. Se un piatto ha il campo **Posizione** impostato al valore _Alto_ allora comparirà nel primo subtotale, se invece ha il campo **Posizione** impostato al valore _Basso_ allora comparirà nel secondo subtotale dello scontrino.  
+Questa suddivisione trova la sua utilità ad esempio se cucina e bar sono divisi. Attenzione che se uno scontrino contiene SOLO piatti che stanno nella posizione _Basso_ (quindi BAR) non uscirà in cucina ma solo in cassa in quanto non contiene piatti che può preparare la cucina.  
+Facciamo un esempio tanto per chiarire:  
+se una persona ordina un caffè e niente altro, lo scontrino esce solo in cassa perché si presuppone che il singolo caffé sia preparato non dalla cucina ma dal bar. Il cliente va con lo scontrino in zona bar e si fa dare il caffé.  
+Se per voi questa distinzione non ha utilità e vi va bene che tutti gli scontrini vengano stampati sia in bar che in cucina allora lasciato il campo **Posizione** al valore _Alto_ per tutti i piatti.  
+
+La colonna **Tipo** permette di definire la tipologia di piatto (primo, secondo, contorno, ....) ed ha solo fini statistici che troverete nei report finali.  
+
+Infine togliete la spunta dalla colonna **Disponibile** se volete che il piatto compaia nella lista ma sia disabilitato e quindi non ordinabile. Utile ad esempio se un piatto è terminato ma non volete toglierlo dalla lista perché potrebbe tornare disponibile a breve.  
+
+
