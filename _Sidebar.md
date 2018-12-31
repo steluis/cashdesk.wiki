@@ -11,3 +11,12 @@
 ### [1.6.1 Configurazione di una stampante tradizionale](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#configurazione-di-una-stampante-tradizionale)
 ### [1.6.2 Scelta e configurazione di una stampante POS](https://github.com/steluis/cashdesk/wiki/Introduzione-e-informazioni-di-base#scelta-e-configurazione-di-una-stampante-pos)
 # 2. Il programma CashDesk
+## [2.1 Introduzione](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#introduzione)
+## [2.2 Finestra di login](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#finestra-di-login)
+## [2.3 Schermata principale](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#schermata-principale)
+## [2.4 Menu stampanti](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#menu-stampanti)
+## [2.4.1 Aggiunta di una stampante](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#aggiunta-di-una-stampante)
+### [2.4.2 Scelta della stampante in cucina](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#scelta-della-stampante-in-cucina)
+## [2.5 Emissione degli scontrini](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#emissione-degli-scontrini)
+## [2.6 Impostazioni](https://github.com/steluis/cashdesk/wiki/Il-programma-CashDesk#impostazioni)
+## 
