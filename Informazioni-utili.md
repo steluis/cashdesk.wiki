@@ -1,6 +1,6 @@
-# Account di default  
 Se installate CashDesk copiando l'immagine iso in una scheda di memoria micro SD per utilizzarla in un Raspberry, vi troverete con una serie di impostazioni di default che riepilogo per comodità qui sotto.  
 
+# Account di default  
 **Utenti SO Linux**
 Utente: root - Password: cashdesk
 Utente: pi - Password: cashdesk
