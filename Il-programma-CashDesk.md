@@ -65,7 +65,7 @@ Se la stampa è andata a buon fine significa che le stampanti sono state install
 # Impostazioni  
 Selezionando la voce _Impostazioni_ del gruppo SETUP nel menu principale, avrete accesso alla pagina seguente.
 
-![](https://github.com/steluis/cashdesk/blob/master/Immagini/schermataimpostazioni1.png)
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/setupimpostazioni1.png)
 
 La parte in alto di questa sezione consente di inserire o rimuovere i piatti disponibili. Per rimuovere un piatto premere il pulsante con la croce, mentre per inserirlo posizionarsi sulla riga al di sotto della quale inserire il nuovo piatto e premere il pulsante con la freccia Blu.  
 Il significato dei campi **Descrizione** e **Importo** è ovvio, mentre il campo **Posizione** può assumere i valori _Alto_ o _Basso_. Se un piatto ha il campo **Posizione** impostato al valore _Alto_ allora comparirà nel primo subtotale, se invece ha il campo **Posizione** impostato al valore _Basso_ allora comparirà nel secondo subtotale dello scontrino.  
@@ -80,7 +80,7 @@ Infine togliete la spunta dalla colonna **Disponibile** se volete che il piatto 
 
 Terminato l'aggiornamento del listino piatti passiamo alla parte in basso delle Impostazioni.  
 
-![](https://github.com/steluis/cashdesk/blob/master/Immagini/schermataimpostazioni2.png)  
+![](https://github.com/steluis/cashdesk/blob/master/Immagini/setupimpostazioni2.png)
 
 Mettete la spunta su **Azzera numero scontrino** se volete che gli scontrini ripartano da 1.  
 Se per qualche ragione volete disabilitare l'uscita degli scontrini dalla stampante in cucina (ad esempio per fare delle prove o perché nella vostra organizzazione una stampante è sufficiente o per qualsiasi altro motivo) allora togliete la spunta dalla voce **Abilita stampante cucina**.  
