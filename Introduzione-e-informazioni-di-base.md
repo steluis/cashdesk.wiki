@@ -36,7 +36,7 @@ Come detto in precedenza, l'installazione su Raspberry è la più immediata in q
 Se tuttavia qualcuno volesse cimentarsi nell'installazione su di un hardware differente la cosa è possibile, fornisco per il momento i macropassi da seguire, una guida più completa sarà sviluppata in futuro:
 1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione va bane.
 2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin. Installare Python 2.7 e la libreria [Python ESC/POS](https://github.com/python-escpos/python-escpos) con le relative dipendenze.
-3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file public_html.zip, andremo così a creare la struttura /home/User/public_html/cashdesk
+3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file [CashDesk_v.1.0.zip](https://github.com/steluis/cashdesk/blob/master/CashDesk_v.1.0.zip), andremo così a creare la struttura /home/User/public_html/cashdesk
 4. Configurare Apache2 affinchè la directory di lavoro contenente le pagine web sia /home/User/public_html/cashdesk
 5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesk' con password 'cashdesk'
 6. Tramite PHPMyadmin creare il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql
