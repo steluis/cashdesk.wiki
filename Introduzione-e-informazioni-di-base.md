@@ -27,7 +27,7 @@ L'installazione su scheda Raspberry PI è la modalità preferita e fortemente ra
 2. Memoria micro SD da almeno 8GB
 3. Stampanti per la stampa delle ricevute/scontrini. Vedere il paragrafo [Stampanti](https://github.com/steluis/cashdesk/wiki#stampanti) per la scelta e la configurazione.
 ## Procedura di installazione
-1. Scaricatevi l'immagine iso del sistema operativo Raspbian contenente il software già installato e configurato
+1. Scaricatevi il [file immagine]([IMMAGINE RASPBIAN](https://drive.google.com/file/d/1UzciTpTYch22d9UtBo2OSTKGJ9HJ2qG5/view?usp=sharing)) .img del sistema operativo Raspbian contenente il software già installato e configurato
 2. Copiate l'immagine nella scheda micro SD, una guida semplice e veloce in italiano si trova [qui](https://www.raspberrypi.org/app/uploads/2012/12/Raspberry_Pi_-_Guida_veloce.pdf) oppure il sito raspberrypi.org contiene innumerevoli [guide](https://www.raspberrypi.org/help/).
 3. Inserite la SD nel Raspberry e iniziare ad utilizzare l'applicazione. Il primo passo da fare è quello di configurare le [stampanti](https://github.com/steluis/cashdesk/wiki#stampanti)
 
@@ -36,15 +36,15 @@ Come detto in precedenza, l'installazione su Raspberry è la più immediata in q
 Se tuttavia qualcuno volesse cimentarsi nell'installazione su di un hardware differente la cosa è possibile, fornisco per il momento i macropassi da seguire, una guida più completa sarà sviluppata in futuro:
 1. Dotarsi di un PC con SO Linux, io ho sempre lavorato con Debian o derivate ma in linea di massima qualsiasi distribuzione va bane.
 2. Installare Apache2, MySQL, PHP7 e PHPMyAdmin. Installare Python 2.7 e la libreria [Python ESC/POS](https://github.com/python-escpos/python-escpos) con le relative dipendenze.
-3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file contenuti nel file [CashDesk_v.1.0.zip](https://github.com/steluis/cashdesk/blob/master/CashDesk_v.1.0.zip), andremo così a creare la struttura /home/User/public_html/cashdesk
+3. Nella directory dell'utente principale che chiamiamo User /home/User copiare la struttura e i file scaricabili dal repository, andremo così a creare la struttura /home/User/public_html/cashdesk. 
 4. Configurare Apache2 affinchè la directory di lavoro contenente le pagine web sia /home/User/public_html/cashdesk
-5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesk' con password 'cashdesk'
-6. Tramite PHPMyadmin creare il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql
+5. Configurare MySQL (MariaDB) con un utente root e un utente chiamato 'cashdesksql' con password 'cashdesksql'
+6. Tramite PHPMyadmin creare il database che servirà al programma. E' sufficiente creare un nuovo database chiamato cashdesk e successivamente importare le tabelle che trovate nel file cashdesk.sql disponibile in repository
 7. Accedete localmente al programma aprendo un browser e digitando http://localhost.
 Se avete fatto tutto correttamente si aprirà la pagina di login. Entrate con uno degli utenti configurati, ad esempio 'utente1' con password 'utente1' e iniziate ad usare il programma.
 
 # Utilizzo del programma
-Se avete installato il software nel Raspberry flashando una memory card a partire dalla iso, inserite la memoria nel Raspberry e accendete la schedina. Questa avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
+Se avete installato il software nel Raspberry flashando una memory card a partire dall'[immagine]([IMMAGINE RASPBIAN](https://drive.google.com/file/d/1UzciTpTYch22d9UtBo2OSTKGJ9HJ2qG5/view?usp=sharing)), inserite la memoria nel Raspberry e accendete la schedina. Questa avrà l'indirizzo IP preimpostato a 192.168.1.100. Se vi va bene in quanto rientra nel range di indirizzi della vostra rete potete lasciarlo così, diversamente editate il file /etc/dhcpcd.conf e modificatelo con gli indirizzi che preferite.
 Gli utenti predefiniti sono:
 * _root_ con password _cashdesk_
 * _pi_ con password _cashdesk_
